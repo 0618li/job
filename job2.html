@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>李_0618_job2</title>
+    <!-- 题目5：2分钟后跳转山东师范大学首页 -->
+    <meta http-equiv="refresh" content="120;url=https://www.sdnu.edu.cn/">
+</head>
+<body>
+    <!-- 题目1：六级标题输出 -->
+    <h1>沃尔玛 (Walmart) 美国6120亿美元 行业零售</h1>
+    <h2>亚马逊 (Amazon) 美国5210亿美元 行业电商与科技</h2>
+    <h3>国家电网 (State Grid) 中国4870亿美元 行业公用事业</h3>
+    <h4>沙特阿美 (Saudi Aramco) 沙特阿拉伯4030亿美元 行业石油能源</h4>
+    <h5>中国石化 (Sinopec) 中国4010亿美元 行业石化能源</h5>
+    <h6>中国石油 (CNPC) 中国3950亿美元 行业石化能源</h6>
+
+    <p></p> <!-- 题目间换段分隔 -->
+   
+   <style>
+   /* 横向排列容器：弹性布局实现三列并排，间距均匀 */
+       .poem-container {
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            margin: 20px 0;
+        }
+        /* 单首诗词容器：固定宽度避免内容溢出，内部垂直排列 */
+       .single-poem {
+            width: 30%;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+        /* 诗词题目：放大至16px（原6px），蒂芙尼蓝、仿宋 */
+       .poem-title {
+            font-size: 16px;
+            color: #81D8D0;
+            font-family: "仿宋", serif;
+            margin: 0 0 8px 0;
+        }
+        /* 诗词作者：放大至14px（原5px），爱马仕橙、隶书 */
+       .poem-author {
+            font-size: 14px;
+            color: #EC8136;
+            font-family: "隶书", serif;
+            margin: 0 0 12px 0;
+        }
+        /* 诗词正文：放大至14px（原5px），卡地亚红、楷体，换行保留格式 */
+       .poem-content {
+            font-size: 14px;
+            color: #AE2423;
+            font-family: "楷体", serif;
+            line-height: 1.8;
+            white-space: pre-line; /* 保留诗句换行 */
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 题目2：三首山东诗人诗词（横向排列） -->
+    <div class="poem-container">
+        <!-- 第一首：李清照《醉花阴·薄雾浓云愁永昼》（济南章丘人） -->
+        <div class="single-poem">
+            <h3 class="poem-title">醉花阴·薄雾浓云愁永昼</h3>
+            <p class="poem-author">宋·李清照</p>
+            <p class="poem-content">薄雾浓云愁永昼，瑞脑销金兽。
+佳节又重阳，玉枕纱厨，半夜凉初透。
+东篱把酒黄昏后，有暗香盈袖。
+莫道不销魂，帘卷西风，人比黄花瘦。</p>
+        </div>
+
+        <!-- 第二首：郑燮《竹石》（曾任山东潍县县令） -->
+        <div class="single-poem">
+            <h3 class="poem-title">竹石</h3>
+            <p class="poem-author">清·郑燮</p>
+            <p class="poem-content">咬定青山不放松，立根原在破岩中。
+千磨万击还坚劲，任尔东西南北风。</p>
+        </div>
+
+        <!-- 第三首：辛弃疾《青玉案·元夕》（山东济南府历城县人） -->
+        <div class="single-poem">
+            <h3 class="poem-title">青玉案·元夕</h3>
+            <p class="poem-author">宋·辛弃疾</p>
+            <p class="poem-content">东风夜放花千树，更吹落、星如雨。
+宝马雕车香满路，凤箫声动，玉壶光转，一夜鱼龙舞。
+蛾儿雪柳黄金缕，笑语盈盈暗香去。
+众里寻他千百度，蓦然回首，那人却在，灯火阑珊处。</p>
+        </div>
+    </div>
+
+    <!-- 与前后题目分隔的换段标签（按要求保留） -->
+    <p></p>
+</body>
+</html>
+
+    <p></p> <!-- 题目间换段分隔 -->
+
+    <!-- 题目3：秋天丰收食物列表 -->
+    <h3>秋天丰收的食物</h3>
+    <!-- 水果（square标记） -->
+    <h4>水果类</h4>
+    <ul style="list-style-type: square;">
+        <li>苹果</li>
+        <li>梨</li>
+        <li>柿子</li>
+        <li>石榴</li>
+        <li>山楂</li>
+        <li>冬枣</li>
+        <li>葡萄</li>
+        <li>柚子</li>
+    </ul>
+
+    <!-- 蔬菜（disc标记） -->
+    <h4>蔬菜类</h4>
+    <ul style="list-style-type: disc;">
+        <li>白菜</li>
+        <li>萝卜</li>
+        <li>南瓜</li>
+        <li>土豆</li>
+        <li>菠菜</li>
+        <li>菜花</li>
+        <li>胡萝卜</li>
+        <li>西兰花</li>
+    </ul>
+
+    <!-- 荤类食物（circle标记） -->
+    <h4>荤类食物</h4>
+    <ul style="list-style-type: circle;">
+        <li>猪肉</li>
+        <li>牛肉</li>
+        <li>羊肉</li>
+        <li>鸡肉</li>
+        <li>鸭肉</li>
+        <li>鲫鱼</li>
+        <li>鲈鱼</li>
+        <li>虾</li>
+    </ul>
+
+    <p></p> <!-- 题目间换段分隔 -->
+
+    <!-- 题目4：汽车价格排序列表（从高到低） -->
+    <h3>汽车价格排行榜（从高到低）</h3>
+    <!-- 欧美系汽车（数字标记） -->
+    <h4>欧美系汽车</h4>
+    <ol style="list-style-type: decimal;">
+        <li>劳斯莱斯幻影</li>
+        <li>宾利慕尚</li>
+        <li>法拉利LaFerrari</li>
+        <li>兰博基尼Aventador</li>
+        <li>保时捷918 Spyder</li>
+        <li>奔驰S级迈巴赫</li>
+        <li>宝马7系顶级版</li>
+        <li>奥迪A8L Horch版</li>
+    </ol>
+
+    <!-- 日韩系汽车（大写字母标记） -->
+    <h4>日韩系汽车</h4>
+    <ol style="list-style-type: upper-alpha;">
+        <li>雷克萨斯LS 500h</li>
+        <li>英菲尼迪QX80</li>
+        <li>讴歌NSX</li>
+        <li>丰田世纪</li>
+        <li>日产途乐顶级版</li>
+        <li>现代捷尼赛思G90</li>
+        <li>起亚K9</li>
+        <li>马自达MX-5 RF</li>
+    </ol>
+
+    <!-- 国产汽车（大写罗马字母标记） -->
+    <h4>国产汽车</h4>
+    <ol style="list-style-type: upper-roman;">
+        <li>红旗L5</li>
+        <li>蔚来EP9</li>
+        <li>理想L9 Max</li>
+        <li>小鹏G9 四驱旗舰版</li>
+        <li>比亚迪汉EV 创世版</li>
+        <li>极氪001 FR</li>
+        <li>长城坦克800</li>
+        <li>吉利银河L7 顶配版</li>
+    </ol>
+</body>
+</html>
